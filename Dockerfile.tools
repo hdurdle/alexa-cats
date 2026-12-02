@@ -1,6 +1,6 @@
 # Image for the setup wizard and the ASK CLI, so nothing else needs
 # installing. Used by the "setup" service in docker-compose.yml.
-FROM node:24-alpine
+FROM node:25-alpine
 
 RUN npm install -g ask-cli@2 && npm cache clean --force
 
